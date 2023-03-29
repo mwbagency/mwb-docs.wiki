@@ -8,18 +8,18 @@ This file will need to be updated with the server information for your project. 
 ```yaml
 variables:
 - key: "ssh_hostname"
-value: "77.72.5.95"
-type: "VAR"
+  value: "77.72.5.95"
+  type: "VAR"
 - key: "ssh_password"
-value: ""
-type: "VAR"
-encrypted: true
+  value: ""
+  type: "VAR"
+  encrypted: true
 - key: "ssh_port"
-value: "722"
-type: "VAR"
+  value: "722"
+  type: "VAR"
 - key: "ssh_username"
-value: ""
-type: "VAR"
+  value: ""
+  type: "VAR"
 ```
 
 The hostname and port are set to the default for our Krystal VPS. Once you create a new account on WHM for the staging/production site, the username and password variables here will need to be set to the cPanel account username and password.
