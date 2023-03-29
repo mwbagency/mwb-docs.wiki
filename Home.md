@@ -9,8 +9,8 @@ Welcome to the mwb-docs wiki!
 
 ## Setup
 
-1. Install the base theme by cloning the latest tag of the [MWB Modules Base repo](https://gitlab.com/visix/wordpress/themes/mwb-modules-base) and following the readme instructions.
-2. Create a new repo using the latest tag of the [MWB Modules Blank repo](https://gitlab.com/visix/wordpress/themes/mwb-modules-blank/) and follow the [compilation instructions](#compilation).
+1. Install the base theme by cloning the latest tag of the [MWB Modules Base repo](https://github.com/mwbagency/mwb-modules-base) and following the readme instructions.
+2. Create a new repo using the latest tag of the [MWB Modules Blank repo](https://github.com/mwbagency/mwb-modules-blank) and follow the [compilation instructions](#compilation).
 
 ## Compilation
 
@@ -35,7 +35,7 @@ An example of contents for this file:
 
 #### Development
 
-1. Run `npm install` on the parent theme ([mwb-modules-base](https://gitlab.com/visix/wordpress/themes/mwb-modules-base))
+1. Run `npm install` on the parent theme ([mwb-modules-base](https://github.com/mwbagency/mwb-modules-base))
 2. Run `npm install` on this child theme
 3. Run `npm run dev` (or `npm run watch` to use the file watcher)
 4. Go to [http://localhost:3000](http://localhost:3000) (unless specified otherwise in the terminal / depending on your browsersync settings)
