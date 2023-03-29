@@ -8,14 +8,14 @@ This file will need to be updated with the server information for your project. 
 ```yaml
 variables:
 - key: "ssh_hostname"
-  value: "77.72.5.95"
+  value: ""
   type: "VAR"
 - key: "ssh_password"
   value: ""
   type: "VAR"
   encrypted: true
 - key: "ssh_port"
-  value: "722"
+  value: ""
   type: "VAR"
 - key: "ssh_username"
   value: ""
