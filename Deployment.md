@@ -6,25 +6,21 @@ The MWB Modules Blank theme comes with a buddy.yaml configuration file in the th
 This file will need to be updated with the server information for your project. In the file, for both pipelines there are some SSH variables defined as follows:
 
 ```yaml
-{
-  "proxy": "http://mwb-agency.local/"
-}
+variables:
+- key: "ssh_hostname"
+value: "77.72.5.95"
+type: "VAR"
+- key: "ssh_password"
+value: ""
+type: "VAR"
+encrypted: true
+- key: "ssh_port"
+value: "722"
+type: "VAR"
+- key: "ssh_username"
+value: ""
+type: "VAR"
 ```
-
-<span dir="">`variables`</span>`:`\
-`-` <span dir="">`key`</span>`:` <span dir="">`"ssh_hostname"`\
-`value`</span>`:` <span dir="">`"77.72.5.95"`\
-`type`</span>`:` <span dir="">`"VAR"`\
-</span>`-` <span dir="">`key`</span>`:` <span dir="">`"ssh_password"`\
-`value`</span>`:` <span dir="">`""`\
-`type`</span>`:` <span dir="">`"VAR"`\
-`encrypted`</span>`:` <span dir="">`true`\
-</span>`-` <span dir="">`key`</span>`:` <span dir="">`"ssh_port"`\
-`value`</span>`:` <span dir="">`"722"`\
-`type`</span>`:` <span dir="">`"VAR"`\
-</span>`-` <span dir="">`key`</span>`:` <span dir="">`"ssh_username"`\
-`value`</span>`:` <span dir="">`""`\
-`type`</span>`:` <span dir="">`"VAR"`</span>
 
 The hostname and port are set to the default for our Krystal VPS. Once you create a new account on WHM for the staging/production site, the username and password variables here will need to be set to the cPanel account username and password.
 
