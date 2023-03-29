@@ -5,6 +5,12 @@ Once you have made an initial git commit to your project repo, you will be able 
 The MWB Modules Blank theme comes with a buddy.yaml configuration file in the theme root, which is pre-configured with two pipelines for deploying to staging and production servers.\
 This file will need to be updated with the server information for your project. In the file, for both pipelines there are some SSH variables defined as follows:
 
+```yaml
+{
+  "proxy": "http://mwb-agency.local/"
+}
+```
+
 <span dir="">`variables`</span>`:`\
 `-` <span dir="">`key`</span>`:` <span dir="">`"ssh_hostname"`\
 `value`</span>`:` <span dir="">`"77.72.5.95"`\
