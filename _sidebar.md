@@ -2,14 +2,14 @@
 
 [Deployment](Deployment)
 
-[Development Guidelines](Development Guidelines)
+[Development Guidelines](Development-Guidelines)
 - [PHP](PHP-Code-Quality-and-Best-Practices)
 - [JavaScript](JavaScript-Code-Quality-and-Best-Practices)
 - [SCSS/CSS](CSS-Code-Quality-and-Best-Practices)
 
 [Blocks](Blocks)
-- [Global blocks](Global blocks)
-- [Content blocks](Content blocks)
+- [Global blocks](Global-blocks)
+- [Content blocks](Content-blocks)
 
 [Components](Components)
 
