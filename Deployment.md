@@ -2,7 +2,7 @@ We use [Buddy](https://buddy.works) to handle deploying sites from local to stag
 
 Once you have made an initial git commit to your project repo, you will be able to set up a new project in Buddy linked to this repo.
 
-The MWB Modules Blank theme comes with a buddy.yaml configuration file in the theme root, which is pre-configured with two pipelines for deploying to staging and production servers.\
+The MWB Modules Blank theme comes with a .buddy directory in the root, containing staging and production configuration files, which have pre-configured two pipelines for deploying to staging and production servers.\
 This file will need to be updated with the server information for your project. In the file, for both pipelines there are some SSH variables defined as follows:
 
 ```yaml
