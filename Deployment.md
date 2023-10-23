@@ -23,6 +23,7 @@ variables:
 ```
 
 The hostname and port are set to the default for our Krystal VPS. Once you create a new account on WHM for the staging/production site, the username and password variables here will need to be set to the cPanel account username and password.
+When creating an account for a staging site, typically the URL should be a subdomain of `mwb.digital`, eg. `https://clientname.mwb.digital`
 
 **Note: The ssh_password variable needs to be encrypted, to do this you will need to go to your project on Buddy, then go to:**\
 **Project Settings -> YAML tools dropdown -> Encrypt sensitive value for YAML**\
