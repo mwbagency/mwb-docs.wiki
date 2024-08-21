@@ -26,7 +26,7 @@ The hostname and port are set to the default for our Krystal VPS. Once you creat
 When creating an account for a staging site, typically the URL should be a subdomain of `mwb.digital`, eg. `https://clientname.mwb.digital`
 
 **Note: The ssh_password variable needs to be encrypted, to do this you will need to go to your project on Buddy, go into either of the pipelines, then go to:**\
-**YAML tab -> YAML tools dropdown -> Encrypt sensitive value for YAML**\
+**YAML tab -> Helpers -> Encrypt**\
 **Enter the cPanel account password in here, then click Copy Value, and paste the encrypted value provided in the YAML file.**
 
 Once you have set these variables and pushed to git, your staging/production deployments should be ready to go.
