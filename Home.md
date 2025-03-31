@@ -54,7 +54,7 @@ You may notice files like app.XXXX.css & app.XXXX.js are generated in the `asset
 
 When you need another colour to be available in the CMS, buttons, tailwind classes, etc. you need to register this so it becomes available in the customizer theme options.
 
-Within `functions.php`, using the `mwb/theme/colours` filter, add each colour name along with a default value, see below. This will allow the system to present this colour within the customizer with the other colours.
+Within `functions.php`, using the `mwb/theme/colours` filter, add each colour name along with a default value, see below. This will allow the system to present this colour within the customizer with the other colours, and will configure the necessary block styles, Tailwind and button classes for this colour.
 
 ```php
 add_filter( 'mwb/theme/colours', function( array $colours ): array {
