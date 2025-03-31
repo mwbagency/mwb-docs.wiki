@@ -18,19 +18,6 @@ It'll be easiest to duplicate an existing content block's files for that type, l
 
 ### Admin selection
 
-In the block editor, you'll be able to choose our content blocks within the list. By default none of the content blocks will be available, this is because we only want to enable the ones that have been designed, rather than giving the clients everything.
+In the block editor, you'll be able to choose our content blocks within the list. By default none of the content blocks in the base theme will be available, this is because we only want to enable the ones that have been designed, rather than giving the clients everything.
 
-To add new blocks to the existing list of choices, add them below in your `functions.php` via the `mwb/blocks/list` filter, e.g.
-
-```
-/**
- * Alter site block choices
- * use a string representation of the class (e.g. 'HERO/001')
- */
-add_filter( 'mwb/blocks/list', function( array $blocks ): array {
-	return array_merge( $blocks, [
-		'SITE/WinemakerMap',
-		...
-	] );
-}, 10, 1 );
-```
+Blocks will be autoloaded from the child theme, so any custom blocks created as above will be available, and to enable blocks from the base theme, they simply need to be copied into the child theme in the same location, as per the HERO001 example above.
