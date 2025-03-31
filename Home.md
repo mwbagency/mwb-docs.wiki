@@ -50,13 +50,11 @@ You may notice files like app.XXXX.css & app.XXXX.js are generated in the `asset
 
 ## Common use cases
 
-### Adding a static colour
+### Adding an additional colour
 
-When you need another colour to be available in the CMS, buttons, tailwind classes, etc. you need to inform the system of them in 3 locations.
+When you need another colour to be available in the CMS, buttons, tailwind classes, etc. you need to register this so it becomes available in the customizer theme options.
 
-### PHP
-
-Within `functions.php`, using the `mwb/theme/colours` filter, add each static colour, see below. This will allow the system to present this colour within the CMS with the other colours, and also allow it to work out if it's light or dark (e.g. for our twig functions like `mwb_text_colour_class('new-colour')`).
+Within `functions.php`, using the `mwb/theme/colours` filter, add each colour name along with a default value, see below. This will allow the system to present this colour within the customizer with the other colours.
 
 ```php
 add_filter( 'mwb/theme/colours', function( array $colours ): array {
@@ -65,48 +63,4 @@ add_filter( 'mwb/theme/colours', function( array $colours ): array {
     'new-colour' => '#228B22',
   ] );
 }, 10, 1 )
-```
-
-### SCSS
-
-Within `resources/scss/app.scss`, add the colour to either `$light-colours` or `$dark-colours`, this will determine if the colour is seen as light or dark, and then automatically set the opposite text colour for legibility. Doing this will generate any of our internal classes (e.g. our buttons variant classes). See below:
-
-```scss
-$light-colours: (
-  ...
-  'new-colour',
-);
-```
-
-or
-
-```scss
-$dark-colours: (
-  ...
-  'new-colour',
-);
-```
-
-### Tailwind
-
-To generate utility classes for your colour (e.g. `bg-new-colour`), you need to add your colour to `tailwind.config.js`.
-
-Add your colour to `theme.extend.colors`, like so:
-
-```js
-module.exports = {
-  ...
-  theme: {
-    ...
-    extend: {
-      colors: {
-        ...
-        'new-colour': '#228B22',
-      },
-      ...
-    },
-    ...
-  },
-  ...
-}
 ```
