@@ -8,7 +8,7 @@ Firstly, we need to get/setup the relevant accounts:
 - Google Analytics (to track analytics for the site)
 - A consent solution (to inform GTM when a user has consented for analytics, and anything else)
 
-_There's a possibility that the client already has some of the above, and/or isn't using Iubenda. If that's the case, we have a fall-back solution for the consent interaction, and the client will have to rely on manual content for the legal pages now that Iubenda won't be generating it for them (privacy and cookie policy)._
+_The client will need to provide content for their Privacy and Cookie policies, or use an online generator for these._
 
 ## What you'll need
 ### Essentials
