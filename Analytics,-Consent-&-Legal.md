@@ -20,9 +20,6 @@ _There's a possibility that the client already has some of the above, and/or isn
       - Universal Analytics tracking ID (i.e. `UA-XXXXXXXXXX-X`) 
       - GA4 measurement ID (i.e. `G-XXXXXXXXXXX`)
 
-### Iubenda
-- Cookie policy ID (i.e. `XXXXXXXX`) (retrieve it by going to the cookie solution embed code on Iubenda and getting the number out from the url following the format `https://www.iubenda.com/privacy-policy/XXXXXXXX/cookie-policy`)
-
 # Consent
 First we need to provide the user with a way to opt-in to the site's privacy and cookie policies.
 
