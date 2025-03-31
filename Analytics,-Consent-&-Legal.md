@@ -1,4 +1,4 @@
-When a site requires analytics (e.g. Google Analytics), we must make sure it only runs when and after the user gives consent (e.g. via Iubenda's accept cookies prompt).
+When a site requires analytics (e.g. Google Analytics), we must make sure it only runs when and after the user gives consent (e.g. via our accept cookies prompt).
 
 [[_TOC_]]
 
